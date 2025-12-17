@@ -1,0 +1,6 @@
+[core]
+    remote = winefines
+['remote "winefine"']
+    url = s3://practices2323
+['remote "winefines"']
+    url = s3://practices2323
